@@ -1,0 +1,26 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Sat Dec 19 19:23:25 2026
+[*]
+[dumpfile] "D:\icarus practice\MUX\mux4to1\mux4to1.vcd"
+[dumpfile_mtime] "Sat Dec 19 13:53:15 2026"
+[dumpfile_size] 685
+[savefile] "D:\icarus practice\MUX\mux4to1\mux4to1.gtkw"
+[timestart] 0
+[size] 1536 793
+[pos] -87 -87
+*-12.708810 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 211
+[signals_width] 78
+[sst_expanded] 1
+[sst_vpaned_height] 222
+@28
+mux4to1_tb.I0
+mux4to1_tb.I1
+mux4to1_tb.I2
+mux4to1_tb.I3
+mux4to1_tb.S0
+mux4to1_tb.S1
+mux4to1_tb.Y
+[pattern_trace] 1
+[pattern_trace] 0
